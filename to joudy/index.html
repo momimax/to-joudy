@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>إلى الغالية جودي ❤️</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #c2185b;
+            --secondary-color: #ff4081;
+            --light-pink: #fce4ec;
+            --dark-pink: #880e4f;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f9d1d1 0%, #f5c3d8 50%, #e0b3f5 100%);
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+            touch-action: manipulation;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 80vh;
+        }
+        
+        .main-content {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            padding: 20px 0;
+        }
+        
+        .header {
+            margin-bottom: clamp(25px, 6vw, 35px);
+            animation: fadeInDown 1.5s ease-out;
+            width: 100%;
+        }
+        
+        h1 {
+            color: var(--primary-color);
+            font-size: clamp(2rem, 7vw, 3rem);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+            line-height: 1.3;
+            word-break: keep-all;
+            padding: 0 10px;
+        }
+        
+        h1:after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 4px;
+            background: linear-gradient(to right, transparent, var(--primary-color), transparent);
+        }
+        
+        .subtitle {
+            color: var(--dark-pink);
+            font-size: clamp(1.1rem, 4vw, 1.5rem);
+            margin-top: 20px;
+            line-height: 1.6;
+            padding: 0 15px;
+        }
+        
+        .button-container {
+            margin: clamp(30px, 8vw, 50px) 0;
+            animation: pulse 2s infinite alternate;
+            padding: 0 15px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .main-btn {
+            background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+            color: var(--white);
+            border: none;
+            padding: clamp(18px, 5vw, 25px) clamp(35px, 10vw, 60px);
+            font-size: clamp(1.5rem, 5vw, 2rem);
+            border-radius: 60px;
+            cursor: pointer;
+            box-shadow: 0 15px 25px rgba(194, 24, 91, 0.4);
+            transition: all 0.3s ease;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            width: 100%;
+            max-width: 450px;
+            touch-action: manipulation;
+            -webkit-user-select: none;
+            user-select: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .main-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(to right, #ff79b0, #d81b60);
+            transition: all 0.5s ease;
+            z-index: -1;
+        }
+        
+        .main-btn:hover:before, .main-btn:active:before {
+            width: 100%;
+        }
+        
+        .main-btn:hover, .main-btn:active {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px rgba(194, 24, 91, 0.5);
+        }
+        
+        .message-box {
+            background-color: var(--white);
+            border-radius: 25px;
+            padding: clamp(25px, 5vw, 35px);
+            margin: clamp(25px, 5vw, 35px) auto;
+            max-width: 750px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 6px solid #ffcdd2;
+            position: relative;
+            display: none;
+            animation: fadeInUp 1s ease-out;
+            overflow: hidden;
+            width: 100%;
+        }
+        
+        .message-box:before {
+            content: "";
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: -20px;
+            bottom: -20px;
+            border-radius: 40px;
+            background: linear-gradient(45deg, var(--secondary-color), var(--primary-color), var(--secondary-color));
+            z-index: -1;
+            opacity: 0.1;
+        }
+        
+        .message-content {
+            color: var(--dark-pink);
+            font-size: clamp(1.1rem, 4vw, 1.5rem);
+            line-height: 1.8;
+            text-align: center;
+        }
+        
+        .message-content p {
+            margin-bottom: clamp(18px, 4vw, 25px);
+            text-align: justify;
+            text-align-last: center;
+        }
+        
+        .hearts {
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: var(--secondary-color);
+            margin: 15px 0;
+            animation: heartbeat 1.5s infinite;
+            line-height: 1.5;
+        }
+        
+        .instagram-btn {
+            background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+            color: var(--white);
+            border: none;
+            padding: clamp(15px, 4vw, 18px) clamp(25px, 6vw, 35px);
+            font-size: clamp(1.1rem, 3.5vw, 1.4rem);
+            border-radius: 60px;
+            cursor: pointer;
+            margin-top: clamp(25px, 5vw, 35px);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            box-shadow: 0 10px 20px rgba(225, 48, 108, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            touch-action: manipulation;
+            -webkit-user-select: none;
+            user-select: none;
+            width: 100%;
+            max-width: 280px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .instagram-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(45deg, #fd1d1d, #e1306c, #c13584);
+            transition: all 0.5s ease;
+            z-index: -1;
+        }
+        
+        .instagram-btn:hover:before, .instagram-btn:active:before {
+            width: 100%;
+        }
+        
+        .instagram-btn:hover, .instagram-btn:active {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px rgba(225, 48, 108, 0.5);
+        }
+        
+        .decoration {
+            position: absolute;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--secondary-color);
+            opacity: 0.6;
+            z-index: -1;
+            pointer-events: none;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .d1 { top: 5%; left: 5%; animation-delay: 0s; }
+        .d2 { top: 10%; right: 8%; animation-delay: 1s; }
+        .d3 { bottom: 10%; left: 8%; animation-delay: 2s; }
+        .d4 { bottom: 8%; right: 5%; animation-delay: 3s; }
+        .d5 { top: 15%; left: 15%; animation-delay: 0.5s; }
+        .d6 { bottom: 15%; right: 15%; animation-delay: 1.5s; }
+        
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.15); }
+            50% { transform: scale(1.1); }
+            75% { transform: scale(1.05); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            33% { transform: translateY(-20px) rotate(5deg); }
+            66% { transform: translateY(10px) rotate(-5deg); }
+        }
+        
+        .message-box.show {
+            display: block;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: var(--dark-pink);
+            font-size: clamp(0.9rem, 3vw, 1.1rem);
+            opacity: 0.8;
+            padding: 0 15px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        /* تحسينات للأجهزة الصغيرة جدًا */
+        @media (max-width: 480px) {
+            body {
+                padding: 15px;
+                align-items: center;
+            }
+            
+            .container {
+                padding: 15px;
+                min-height: 85vh;
+            }
+            
+            .main-content {
+                padding: 10px 0;
+            }
+            
+            .message-content p {
+                line-height: 1.7;
+                text-align: justify;
+                text-align-last: center;
+                hyphens: auto;
+            }
+            
+            .main-btn {
+                font-size: 1.4rem;
+                padding: 20px 40px;
+            }
+            
+            .decoration {
+                opacity: 0.4; /* تخفيف الزخارف في الشاشات الصغيرة */
+                font-size: 1.5rem;
+            }
+            
+            h1 {
+                margin-top: 10px;
+            }
+        }
+        
+        /* تحسينات للأجهزة اللوحية */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .container {
+                max-width: 85%;
+            }
+            
+            .message-box {
+                max-width: 85%;
+            }
+            
+            .main-content {
+                padding: 40px 0;
+            }
+        }
+        
+        /* تحسينات للأجهزة ذات الشاشات الكبيرة */
+        @media (min-width: 1025px) {
+            .container {
+                max-width: 850px;
+            }
+            
+            .main-content {
+                padding: 50px 0;
+            }
+        }
+        
+        /* تحسينات للشاشات الطويلة */
+        @media (min-height: 800px) and (max-width: 768px) {
+            .container {
+                min-height: 70vh;
+            }
+            
+            .main-content {
+                padding: 40px 0;
+            }
+        }
+        
+        /* تحسينات للشاشات القصيرة */
+        @media (max-height: 600px) {
+            .container {
+                min-height: 90vh;
+                padding: 10px;
+            }
+            
+            .main-content {
+                padding: 10px 0;
+            }
+            
+            .button-container {
+                margin: 20px 0;
+            }
+            
+            .header {
+                margin-bottom: 15px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+                margin-bottom: 10px;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+                margin-top: 10px;
+            }
+        }
+        
+        /* منع التكبير على الأجهزة الصغيرة */
+        @media (max-width: 768px) {
+            input, select, textarea, button {
+                font-size: 16px;
+            }
+        }
+        
+        /* تحسين لمس للأجهزة التي تعمل باللمس */
+        @media (hover: none) and (pointer: coarse) {
+            .main-btn, .instagram-btn {
+                min-height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .main-btn:active, .instagram-btn:active {
+                transform: translateY(-5px);
+                transition: transform 0.1s;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- عناصر زخرفية -->
+    <div class="decoration d1">❀</div>
+    <div class="decoration d2">✿</div>
+    <div class="decoration d3">❁</div>
+    <div class="decoration d4">✾</div>
+    <div class="decoration d5">✦</div>
+    <div class="decoration d6">✧</div>
+    
+    <div class="container">
+        <div class="main-content">
+            <div class="header">
+                <h1>إلى الغالية جودي ❤️</h1>
+                <p class="subtitle">رسالة خاصة مليئة بالجمال</p>
+            </div>
+            
+            <div class="button-container">
+                <button class="main-btn" id="mainButton">اضغطي الزر يا حلوة</button>
+            </div>
+        </div>
+        
+        <div class="message-box" id="messageBox">
+            <div class="message-content">
+                <p>جودي الغالية❤️</p>
+                <p>اليوم فاض قلبي بكلماتٍ أردت أن أهديكِ إياها، لأنكِ تستحقين كل جميل وحلو.</p>
+                <p>جودي، اسمكِ في قلبي كأنه لحنٌ جميل لا يتوقف عن العزف، يملأ أيامي فرحًا وسعادة. كلما ذكرتكِ، تذكرت كيف تضيئين حياتي بنوركِ الهادئ وابتسامتكِ التي تشرق كشمس الصباح.</p>
+                <p>أنتِ كالوردة النادرة، برائحة تفوح عطرًا، وبجمال يخطف الأنفاس. في عينيكِ سماءٌ صافية أرى فيها كل أحلامي، وفي قلبكِ دفءٌ يجعل العالم مكانًا أجمل.</p>
+                <p>أحب الطريقة التي تفكرين بها، وطريقة كلامكِ التي تمس القلب بلطف، وضحكتكِ التي تشبه تباشير الربيع. وجودكِ في حياتي هو أجمل هدئة قدّرتني بها الأقدار.</p>
+                <p>جودي، قد لا أملك كل الكلمات التي تعبر عن كمّ مشاعري تجاهكِ، لكن كل ما أعرفه أن قلبي يختاركِ كل يوم، وكل ساعة، وكل لحظة.</p>
+                <p>لكِ مني كل الحب والجمال،</p>
+                <p>محمد💖</p>
+                <div class="hearts">❤️ ❤️ ❤️</div>
+                
+                <a href="https://www.instagram.com/joudy.allbabidi/" class="instagram-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i> حساب الحلوين
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>صنع بتأني واهتمام خاص🙌💞</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mainButton = document.getElementById('mainButton');
+            const messageBox = document.getElementById('messageBox');
+            const mainContent = document.querySelector('.main-content');
+            const container = document.querySelector('.container');
+            
+            // ضبط ارتفاع العناصر لتكون في المنتصف
+            function centerContent() {
+                const windowHeight = window.innerHeight;
+                const containerHeight = container.offsetHeight;
+                
+                if (containerHeight < windowHeight * 0.8) {
+                    container.style.minHeight = '80vh';
+                }
+                
+                // إخفاء الفوتر مؤقتاً حتى تظهر الرسالة
+                document.querySelector('.footer').style.visibility = 'hidden';
+            }
+            
+            // استدعاء الدالة عند التحميل وعند تغيير حجم النافذة
+            centerContent();
+            window.addEventListener('resize', centerContent);
+            
+            // دعم اللمس للأجهزة المحمولة
+            mainButton.addEventListener('touchstart', function(e) {
+                e.preventDefault();
+                this.style.transform = 'scale(0.95)';
+                this.style.opacity = '0.9';
+            }, {passive: false});
+            
+            mainButton.addEventListener('touchend', function(e) {
+                e.preventDefault();
+                handleButtonClick();
+            }, {passive: false});
+            
+            mainButton.addEventListener('click', handleButtonClick);
+            
+            function handleButtonClick() {
+                // تشغيل أنيميشن الزر
+                mainButton.style.transform = 'scale(0.95)';
+                mainButton.style.opacity = '0.8';
+                
+                // إخفاء الزر بعد النقر
+                setTimeout(() => {
+                    mainButton.style.display = 'none';
+                    // إخفاء المحتوى الرئيسي
+                    mainContent.style.display = 'none';
+                    // إظهار الرسالة مع أنيميشن
+                    messageBox.classList.add('show');
+                    // إظهار الفوتر
+                    document.querySelector('.footer').style.visibility = 'visible';
+                    
+                    // إضافة تأثيرات إضافية للرسالة
+                    const hearts = document.querySelector('.hearts');
+                    hearts.innerHTML = '❤️ ❤️ ❤️ ❤️ ❤️';
+                    
+                    // إضافة أنيميشن للأزرار داخل الرسالة
+                    const instagramBtn = document.querySelector('.instagram-btn');
+                    instagramBtn.style.animation = 'pulse 2s infinite alternate';
+                    
+                    // إنشاء تأثيرات نجمية (فقط في الأجهزة الكبيرة)
+                    if (window.innerWidth > 480) {
+                        createStars();
+                    }
+                    
+                    // إعادة تمركز المحتوى بعد ظهور الرسالة
+                    setTimeout(centerContent, 100);
+                }, 300);
+            }
+            
+            function createStars() {
+                const body = document.querySelector('body');
+                
+                for (let i = 0; i < 25; i++) {
+                    const star = document.createElement('div');
+                    star.innerHTML = '✦';
+                    star.style.position = 'fixed';
+                    star.style.color = '#ff4081';
+                    star.style.opacity = '0';
+                    star.style.fontSize = Math.random() * 20 + 10 + 'px';
+                    star.style.left = Math.random() * 100 + '%';
+                    star.style.top = Math.random() * 100 + '%';
+                    star.style.zIndex = '0';
+                    star.style.pointerEvents = 'none';
+                    star.style.animation = `fadeInOut ${Math.random() * 4 + 3}s ease-in-out ${Math.random() * 2}s infinite`;
+                    
+                    body.appendChild(star);
+                }
+                
+                // إضافة الأنيميشن للنجوم
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes fadeInOut {
+                        0%, 100% { opacity: 0; transform: scale(0.5) rotate(0deg); }
+                        50% { opacity: 0.6; transform: scale(1) rotate(180deg); }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+            
+            // منع التكبير المزدوج على الأجهزة المحمولة
+            let lastTouchEnd = 0;
+            document.addEventListener('touchend', function(event) {
+                const now = (new Date()).getTime();
+                if (now - lastTouchEnd <= 300) {
+                    event.preventDefault();
+                }
+                lastTouchEnd = now;
+            }, false);
+        });
+    </script>
+</body>
+</html>
